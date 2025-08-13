@@ -15,7 +15,6 @@ Experienced in applying quantitative methods to address real-world economic and 
 
 - **Education:**  
   - M.Sc. Econometrics and FinTech, Cochin University of Science and Technology (2024–2026)  
-  - B.A. Economics, [], [Insert Year of Graduation]
 
 
 ## Research and Projects
