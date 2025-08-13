@@ -25,7 +25,7 @@ Experienced in applying quantitative methods to address real-world economic and 
 
 ## Contact
  
-- **Email:** parvathisajeevmangalath@gmaile.com 
+- **Email:** parvathisajeevmangalath@gmail.com 
 
 
 
